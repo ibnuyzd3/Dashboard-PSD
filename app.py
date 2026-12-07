@@ -110,7 +110,7 @@ span[data-baseweb="tag"] {background-color: #5b21b6 !important; color: #f3e8ff !
 .hero-text {position:relative; z-index:1; min-width:0;}
 .hero-kicker {font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:#d8c8ff; margin:0 0 3px; line-height:1.45;}
 .hero-members {font-size:.54rem; font-weight:500; letter-spacing:.015em; text-transform:none; color:#e4d9ff;}
-.hero-text h1 {margin:0; padding:0; font-size:1.35rem; line-height:1.25; color:#fff;}
+.hero-text h1 {margin:0; padding:0; font-size:1.15rem; line-height:1.25; color:#fff;}
 .hero-logos {position:relative; z-index:1; display:flex; gap:10px; flex-shrink:0;}
 .hero-logo {width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:rgba(23,15,39,.6); border:1px solid rgba(255,255,255,.14); box-shadow:0 0 16px var(--glow);}
 .hero-logo img {width:21px; height:21px;}
@@ -707,8 +707,8 @@ if st.session_state.active_page == "Beranda":
         for p in PLATFORM_ORDER)
     st.markdown(
         '<div class="hero-home"><span class="hero-orb o1"></span><span class="hero-orb o2"></span>'
-        '<div class="hero-text"><div class="hero-kicker">PENGANTAR SAINS DATA · KELOMPOK 6 <span class="hero-members">- Fadly Syabani - Rifdah Nasyiah Arini - Dylan Aurell Anwar - Ibnu Yazid - Rio Faudzan Pritajaya - M. Dava Arya Permadi - Dr. Cici Suhaeni, S.Si., M.Si., Ph.D.</span></div>'
-        '<h1>Dashboard Ulasan Google Play Store Aplikasi Sosial Media Populer di Indonesia</h1></div>'
+        '<div class="hero-text"><div class="hero-kicker">PENGANTAR SAINS DATA · KELOMPOK 6 <span class="hero-members">· Fadly Syabani · Rifdah Nasyiah Arini · Dylan Aurell Anwar · Ibnu Yazid · Rio Faudzan Pritajaya · M. Dava Arya Permadi · Dosen Pengampu: Dr. Cici Suhaeni, S.Si., M.Si., Ph.D.</span></div>'
+        '<h1>Analisis Sentimen dan Identifikasi Keluhan Ulasan Google Play Store pada Enam Aplikasi Media Sosial Populer</h1></div>'
         f'<div class="hero-logos">{_logos}</div></div>', unsafe_allow_html=True)
 page = st.radio("Menu", PAGES, label_visibility="collapsed", horizontal=True, key="active_page")
 if page == "Beranda":
@@ -716,7 +716,7 @@ if page == "Beranda":
     with konteks[0].container(border=True):
         st.markdown('<div class="overview-context"><b><svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Latar belakang</b>Aplikasi media sosial menjadi bagian utama aktivitas digital masyarakat Indonesia, sehingga perubahan fitur, iklan, maupun gangguan teknis langsung memengaruhi pengalaman jutaan penggunanya.</div>', unsafe_allow_html=True)
     with konteks[1].container(border=True):
-        st.markdown('<div class="overview-context"><b><svg viewBox="0 0 24 24" fill="none" stroke="#f5d0fe" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="#f5d0fe"/></svg>Tujuan</b>Merangkum rating dan sentimen untuk melihat platform yang sudah kuat dan yang perlu perhatian.</div>', unsafe_allow_html=True)
+        st.markdown('<div class="overview-context"><b><svg viewBox="0 0 24 24" fill="none" stroke="#f5d0fe" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="#f5d0fe"/></svg>Tujuan</b>Mengeksplorasi rating, kata kunci keluhan, dan prediksi sentimen pada ulasan Google Play Store untuk membandingkan kondisi antarplatform serta menyoroti catatan keterbatasan data.</div>', unsafe_allow_html=True)
     st.subheader("Detail Dataset")
     jumlah = len(f)
     jumlah_platform = f.Platform.nunique()
